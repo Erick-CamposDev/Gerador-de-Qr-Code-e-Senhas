@@ -1,9 +1,10 @@
 # 🚀 Gerador de QR CODE e Senhas.
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow)
+![Node.js](https://img.shields.io/badge/Node.js-20+-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
-![Node.js](https://img.shields.io/badge/node-%3E%3D14.0.0-brightgreen)
-![Build](https://img.shields.io/badge/build-passing-success)
+![Status](https://img.shields.io/badge/status-concluído-brightgreen)
 
 ---
 
